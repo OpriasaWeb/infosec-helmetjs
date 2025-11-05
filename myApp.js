@@ -1,6 +1,9 @@
 const express = require('express');
 const app = express();
+const helmet = require('helmet');
 
+// Use Helmet to secure HTTP headers
+app.use(helmet());
 
 
 
